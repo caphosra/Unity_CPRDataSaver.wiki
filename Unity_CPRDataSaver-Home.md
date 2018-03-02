@@ -1,4 +1,3 @@
-# Unity_CPRDataSaver
 With CPRSaveData, you can create encrypted save data that is hard to be rewritten!
 
 ## Description
