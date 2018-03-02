@@ -1,1 +1,2 @@
-Test
+* Home
+* How it works
